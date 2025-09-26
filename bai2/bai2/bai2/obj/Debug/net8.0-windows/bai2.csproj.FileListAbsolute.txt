@@ -1,0 +1,6 @@
+E:\N\BT_C#\bai2\bai2\bai2\obj\Debug\net8.0-windows\bai2.Form1.resources
+E:\N\BT_C#\bai2\bai2\bai2\obj\Debug\net8.0-windows\bai2.csproj.GenerateResource.cache
+E:\N\BT_C#\bai2\bai2\bai2\obj\Debug\net8.0-windows\bai2.GeneratedMSBuildEditorConfig.editorconfig
+E:\N\BT_C#\bai2\bai2\bai2\obj\Debug\net8.0-windows\bai2.AssemblyInfoInputs.cache
+E:\N\BT_C#\bai2\bai2\bai2\obj\Debug\net8.0-windows\bai2.AssemblyInfo.cs
+E:\N\BT_C#\bai2\bai2\bai2\obj\Debug\net8.0-windows\bai2.csproj.CoreCompileInputs.cache

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\N\\BT_C#\\bai2\\bai2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|e:\\n\\bt_c#\\bai2\\bai2\\bai2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|solutionrelative:bai2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|E:\\N\\BT_C#\\bai2\\bai2\\bai2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|solutionrelative:bai2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|e:\\n\\bt_c#\\bai2\\bai2\\bai2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|solutionrelative:bai2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|e:\\n\\bt_c#\\bai2\\bai2\\bai2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FFBF57C-7675-4399-9A3A-6E0B2E3A2777}|bai2\\bai2.csproj|solutionrelative:bai2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Form1.cs",
+              "RelativeDocumentMoniker": "bai2\\Form1.cs",
+              "ToolTip": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Form1.cs [Design]",
+              "RelativeToolTip": "bai2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:56:33.184Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Program.cs",
+              "RelativeDocumentMoniker": "bai2\\Program.cs",
+              "ToolTip": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Program.cs",
+              "RelativeToolTip": "bai2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:52:08.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Form1.cs",
+              "RelativeDocumentMoniker": "bai2\\Form1.cs",
+              "ToolTip": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Form1.cs",
+              "RelativeToolTip": "bai2\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:40:12.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "bai2\\Form1.Designer.cs",
+              "ToolTip": "E:\\N\\BT_C#\\bai2\\bai2\\bai2\\Form1.Designer.cs",
+              "RelativeToolTip": "bai2\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T14:48:58.959Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
